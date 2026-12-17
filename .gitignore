@@ -133,3 +133,6 @@ Thumbs.db
 .env.local
 backend/discord_config.json
 
+
+# LMUltra fork: keep the requirements file tracked despite the *.txt rule
+!backend/requirements-lmultra.txt

@@ -1,0 +1,9 @@
+# Зависимости пакета backend/lmultra (сканированы по реальным импортам кода).
+# Проверено в C:/LLM_stuff/python/3.15.3: duckdb 2.0.1, psutil 7.2.2 установлены.
+
+duckdb>=2.0.1        # adapters/duckdb.py, synthetic/generator.py (ленивый импорт)
+psutil>=7.0          # overlay_window.py, vendor/pyRfactor2SharedMemory (опционально, graceful fallback)
+
+# Необязательно (не требуется для тестов; mock-путь по умолчанию):
+#   ldparser — gotzl/ldparser, ленивый шов в adapters/motec.py:
+#   pip install git+https://github.com/gotzl/ldparser
