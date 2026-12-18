@@ -44,6 +44,8 @@ C:/LLM_stuff/python/3.15.3/python.exe -m pytest tests_lmultra -q
 
 ## Статус интеграции
 
+- Калибровка, пороги и особенности shared memory LMU — в
+  [`docs/lmultra_calibration_and_quirks.md`](docs/lmultra_calibration_and_quirks.md).
 - **UI-интеграция — следующий этап** (FastAPI-роуты, вкладки фронтенда).
   На этом этапе `backend/app`, `backend/main.py`, `frontend/` и `desktop/`
   не изменялись.
